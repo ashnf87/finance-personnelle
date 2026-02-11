@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.BudgetController"
+      spacing="20"
+      alignment="CENTER"
+      style="-fx-padding:40;">
+
+    <Label text="Gestion du Budget Mensuel"
+           style="-fx-font-size:22; -fx-font-weight:bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Budget mensuel :" />
+        <TextField fx:id="budgetField" promptText="Ex: 500" prefWidth="120"/>
+        <Label text="€"/>
+    </HBox>
+
+    <Button text="Enregistrer le budget"
+            onAction="#saveBudget"
+            style="-fx-background-color:#4CAF50; -fx-text-fill:white;"/>
+
+    <Label fx:id="statusLabel"
+           text=""
+           style="-fx-font-size:13;"/>
+
+</VBox>

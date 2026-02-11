@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="12" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AjoutDepenseController">
+
+    <Label text="Ajouter une dépense" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="titleField" promptText="Titre"/>
+
+    <TextField fx:id="amountField" promptText="Montant"/>
+
+    <ComboBox fx:id="categoryBox" promptText="Catégorie"/>
+
+    <DatePicker fx:id="datePicker"/>
+
+    <Button text="Enregistrer" onAction="#saveExpense"/>
+    <Button text="Retour" onAction="#back"/>
+
+</VBox>

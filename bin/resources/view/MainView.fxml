@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainController">
+
+    <!-- TOP BAR -->
+    <top>
+        <fx:include source="TopBar.fxml"/>
+    </top>
+
+    <!-- SIDE MENU -->
+    <left>
+        <fx:include source="SideMenu.fxml"/>
+    </left>
+
+    <!-- CONTENT -->
+    <center>
+        <StackPane fx:id="contentPane"/>
+    </center>
+
+</BorderPane>

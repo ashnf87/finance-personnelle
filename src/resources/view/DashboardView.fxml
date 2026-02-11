@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.DashboardController">
+
+    <Label fx:id="welcomeLabel" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label text="Tableau de bord"/>
+
+	<Button text="Ajout Dépense" onAction="#showAjout"/>
+	<Button text="Historique" onAction="#goToHistorique"/>
+	<Button text="Budget" onAction="#goToBudget"/>
+    <Button text="Déconnexion" onAction="#logout"/>
+
+</VBox>

@@ -1,0 +1,26 @@
+<VBox spacing="15" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.StatsController">
+
+    <Label text="📊 Statistiques" styleClass="title"/>
+
+    <GridPane hgap="20" vgap="15">
+
+        <Label text="Total dépenses :" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Label fx:id="totalLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre de dépenses :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Label fx:id="countLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Moyenne :" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="averageLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Budget mensuel :" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="budgetLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Restant :" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <Label fx:id="remainingLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    </GridPane>
+
+</VBox>

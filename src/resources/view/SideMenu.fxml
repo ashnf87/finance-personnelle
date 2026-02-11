@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15"
+      style="-fx-background-color:#102A56; -fx-padding:20;"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.SideMenuController">
+
+    <Button text="🏠 Dashboard" onAction="#goDashboard"/>
+    <Button text="➕ Ajouter Dépense" onAction="#goAjout"/>
+	<Button text="Historique" onAction="#goToHistorique"/>
+	<Button text="Stats" onAction="#goToStats"/>
+    <Button text="💰 Budget" onAction="#goBudget"/>
+</VBox>

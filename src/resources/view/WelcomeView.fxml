@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.ImageView?>
+
+<VBox spacing="15"
+      alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.WelcomeController">
+
+    <ImageView fx:id="logoImage"
+               fitWidth="140"
+               fitHeight="140"
+               preserveRatio="true"/>
+
+    <Label text="Finance Personnelle"/>
+
+    <Label text="Gérez vos finances simplement et intelligemment"/>
+
+	<Button text="Commencer" onAction="#goToRegister"/>
+	<Button text="Connexion" onAction="#goToLogin"/>
+
+</VBox>

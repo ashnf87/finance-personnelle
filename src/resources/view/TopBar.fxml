@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox spacing="20" alignment="CENTER_LEFT"
+      style="-fx-background-color:#0A1E3F; -fx-padding:15;"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.TopBarController">
+
+    <Label text="FinanceApp"
+           style="-fx-text-fill:white; -fx-font-size:20; -fx-font-weight:bold;"/>
+
+    <Region HBox.hgrow="ALWAYS"/>
+
+    <TextField fx:id="searchField"
+               promptText="Rechercher..."
+               prefWidth="250"/>
+
+    <Button text="👤 Profil" onAction="#openProfile"/>
+</HBox>
